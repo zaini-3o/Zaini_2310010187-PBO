@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: 127.0.0.1
--- Generation Time: Nov 11, 2025 at 12:42 PM
+-- Generation Time: Jan 10, 2026 at 06:47 PM
 -- Server version: 10.4.28-MariaDB
 -- PHP Version: 8.2.4
 
@@ -62,7 +62,8 @@ CREATE TABLE `booking` (
 
 INSERT INTO `booking` (`id_booking`, `id_konsumen`, `tanggal`, `jam`) VALUES
 (1, 1, '2025-11-12', '09:00:00'),
-(2, 2, '2025-11-13', '13:00:00');
+(2, 2, '2025-11-13', '13:00:00'),
+(3, 4, '2025-10-12', '07:00:00');
 
 -- --------------------------------------------------------
 
@@ -82,8 +83,10 @@ CREATE TABLE `konsumen` (
 --
 
 INSERT INTO `konsumen` (`id_konsumen`, `nama_konsumen`, `alamat`, `no_hp`) VALUES
-(1, 'Andini', 'Jl. Mawar No.5', '08123456789'),
-(2, 'Rina', 'Jl. Melati No.3', '08121212121');
+(1, 'Andina', 'Jl. Mawar No.5', '08123456789'),
+(2, 'Rina', 'Jl. Melati No.3', '08121212121'),
+(4, 'Zaini', 'Jl. Veteran No.1', '08123212312'),
+(5, 'Andini', 'Jl. Mawar No.5', '08123456789');
 
 -- --------------------------------------------------------
 
@@ -105,7 +108,8 @@ CREATE TABLE `pesanan` (
 
 INSERT INTO `pesanan` (`id_pesanan`, `id_konsumen`, `id_barang`, `jumlah`, `total`) VALUES
 (1, 1, 1, 2, 50000),
-(2, 2, 3, 1, 10000);
+(2, 2, 3, 1, 10000),
+(3, 4, 1, 4, 100000);
 
 -- --------------------------------------------------------
 
@@ -201,25 +205,25 @@ ALTER TABLE `user`
 -- AUTO_INCREMENT for table `barang`
 --
 ALTER TABLE `barang`
-  MODIFY `id_barang` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=5;
+  MODIFY `id_barang` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=7;
 
 --
 -- AUTO_INCREMENT for table `booking`
 --
 ALTER TABLE `booking`
-  MODIFY `id_booking` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;
+  MODIFY `id_booking` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=4;
 
 --
 -- AUTO_INCREMENT for table `konsumen`
 --
 ALTER TABLE `konsumen`
-  MODIFY `id_konsumen` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=4;
+  MODIFY `id_konsumen` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=6;
 
 --
 -- AUTO_INCREMENT for table `pesanan`
 --
 ALTER TABLE `pesanan`
-  MODIFY `id_pesanan` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;
+  MODIFY `id_pesanan` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=4;
 
 --
 -- AUTO_INCREMENT for table `transaksi`

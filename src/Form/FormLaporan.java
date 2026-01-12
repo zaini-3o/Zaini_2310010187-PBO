@@ -23,6 +23,7 @@ public class FormLaporan extends javax.swing.JFrame {
      */
     public FormLaporan() {
         initComponents();
+        setDefaultCloseOperation(javax.swing.WindowConstants.DISPOSE_ON_CLOSE);
         crud.connect();
         java.time.LocalDate now = java.time.LocalDate.now();
         txtTglAwal.setText(now.minusDays(7).toString());
